@@ -1,7 +1,7 @@
 import { assertEquals } from "@std/assert";
 import { runPart } from "@macil/aocd";
 import { BinaryHeap } from "@std/data-structures/binary-heap";
-import { ascend, descend } from "jsr:@std/data-structures/comparators";
+import { ascend, descend } from "@std/data-structures/comparators";
 
 function parse(input: string): number[] {
   return input.trimEnd().split("\n").map(Number);
