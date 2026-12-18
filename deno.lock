@@ -1,0 +1,91 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@cross/deepmerge@1": "1.0.1",
+    "jsr:@cross/dir@^1.1.0": "1.3.3",
+    "jsr:@cross/env@1": "1.0.5",
+    "jsr:@cross/fs@~0.1.11": "0.1.14",
+    "jsr:@cross/runtime@1": "1.2.1",
+    "jsr:@cross/utils@0.16": "0.16.0",
+    "jsr:@korkje/memz@0.2.1": "0.2.1",
+    "jsr:@macil/aocd@^2.0.5": "2.0.5",
+    "jsr:@std/assert@^1.0.16": "1.0.19",
+    "jsr:@std/cli@^1.0.6": "1.0.32",
+    "jsr:@std/internal@^1.0.12": "1.0.14",
+    "jsr:@std/internal@^1.0.14": "1.0.14",
+    "jsr:@std/path@^1.0.8": "1.1.6"
+  },
+  "jsr": {
+    "@cross/deepmerge@1.0.1": {
+      "integrity": "7a224229f1a463087d62cef8729d26263ed4f5e3c2f2bfec64fc0a16a9dbc754"
+    },
+    "@cross/dir@1.3.3": {
+      "integrity": "399275e1636bff91ce289669c007f471b94e1ed566c23c799684452bc4e8b872",
+      "dependencies": [
+        "jsr:@cross/env",
+        "jsr:@cross/runtime",
+        "jsr:@cross/utils"
+      ]
+    },
+    "@cross/env@1.0.5": {
+      "integrity": "7690e408079ac0a50b0d5f603d3b0684b4e8bb4cf1c924d9183030218c7c396e",
+      "dependencies": [
+        "jsr:@cross/deepmerge",
+        "jsr:@cross/runtime"
+      ]
+    },
+    "@cross/fs@0.1.14": {
+      "integrity": "d59c53ef26e02d1d0369b0bcf1d01dbac89ef2fbc938c00ae9d8e7ed281ae96b",
+      "dependencies": [
+        "jsr:@cross/env",
+        "jsr:@cross/runtime",
+        "jsr:@std/path"
+      ]
+    },
+    "@cross/runtime@1.2.1": {
+      "integrity": "f462fcf2fd678f9073291b4e55209b90f58c8d508764a84205d178abdcf22fc9"
+    },
+    "@cross/utils@0.16.0": {
+      "integrity": "c6333cafd9be41a04c449655120989b8f3601322f7344db30f9d00eef7bc942f",
+      "dependencies": [
+        "jsr:@cross/fs",
+        "jsr:@cross/runtime"
+      ]
+    },
+    "@korkje/memz@0.2.1": {
+      "integrity": "ea68db152c9454143a8440edfd88ec7710b73a9c334a81f4299ef0cd6de5c25f"
+    },
+    "@macil/aocd@2.0.5": {
+      "integrity": "a655bf5bd24592f379a8461bb7f9e27764f20081c4d75e7a2a6fd496f7dfb8fb",
+      "dependencies": [
+        "jsr:@cross/dir",
+        "jsr:@korkje/memz",
+        "jsr:@std/cli"
+      ]
+    },
+    "@std/assert@1.0.19": {
+      "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
+      "dependencies": [
+        "jsr:@std/internal@^1.0.12"
+      ]
+    },
+    "@std/cli@1.0.32": {
+      "integrity": "188b3a100d6202d64e3f5bd3d799c7fa4f6d77f92cc65eb7f641c1fa0aa92a66"
+    },
+    "@std/internal@1.0.14": {
+      "integrity": "291516b3d4c35024d6ffbc0a9df5bf4c64116e05b50012cf846710152d2ffdf7"
+    },
+    "@std/path@1.1.6": {
+      "integrity": "c68485c2a4dfbb5ae3cc74fae4e8c4e5d874cf8a8ed12927917235c758b46cbe",
+      "dependencies": [
+        "jsr:@std/internal@^1.0.14"
+      ]
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@macil/aocd@^2.0.5",
+      "jsr:@std/assert@^1.0.16"
+    ]
+  }
+}
