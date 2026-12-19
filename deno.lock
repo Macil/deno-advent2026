@@ -1,6 +1,7 @@
 {
   "version": "5",
   "specifiers": {
+    "jsr:@alexreardon/limit-once@0.8": "0.8.0",
     "jsr:@cliffy/command@^1.3.1": "1.3.1",
     "jsr:@cliffy/flags@^1.3.1": "1.3.1",
     "jsr:@cliffy/internal@^1.3.1": "1.3.1",
@@ -13,6 +14,7 @@
     "jsr:@cross/utils@0.16": "0.16.0",
     "jsr:@korkje/memz@0.2.1": "0.2.1",
     "jsr:@macil/aocd@^2.0.5": "2.0.5",
+    "jsr:@macil/grid@~0.2.2": "0.2.2",
     "jsr:@std/assert@^1.0.16": "1.0.19",
     "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/cli@^1.0.6": "1.0.32",
@@ -26,6 +28,9 @@
     "jsr:@std/text@^1.0.19": "1.1.0"
   },
   "jsr": {
+    "@alexreardon/limit-once@0.8.0": {
+      "integrity": "5d074aa6470a789b90ff0c108f0a1bb32815a1e16e7fb5e0f14c571e0afb8d0e"
+    },
     "@cliffy/command@1.3.1": {
       "integrity": "366ab6d5f68abe3ded22c09f65c151cfba600fa26690a4763f390c2f1e07ca4d",
       "dependencies": [
@@ -101,6 +106,12 @@
         "jsr:@std/path@^1.0.6"
       ]
     },
+    "@macil/grid@0.2.2": {
+      "integrity": "ac55932d95c3860f86c5dbb20a20c6ce0b8ef4866942eeb28925d2d90a0f6822",
+      "dependencies": [
+        "jsr:@alexreardon/limit-once"
+      ]
+    },
     "@std/assert@1.0.19": {
       "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
       "dependencies": [
@@ -135,6 +146,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@macil/aocd@^2.0.5",
+      "jsr:@macil/grid@~0.2.2",
       "jsr:@std/assert@^1.0.16",
       "jsr:@std/data-structures@^1.1.3"
     ]
